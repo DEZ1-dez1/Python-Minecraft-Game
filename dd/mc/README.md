@@ -1,1 +1,1 @@
-başka bir github yerinden alındı
+başka bir github projesinin geliştirilmiş hâli dir
